@@ -6,7 +6,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 | **10,000 rows** | **Random Forest** | **98.25%** | **94.49%** | **0.9802** |
 
-[View research report (Turnitin PDF)](docs/ML_PROJECT_REPORT_FULL_FINAL.pdf) · [Watch HTML/ML presentation video](docs/ML%20PRESENTATION%20ZOOM.mp4) · [Open notebook](notebooks/Employee_Attrition_10000_Google_Colab.ipynb)
+[View research report (Turnitin PDF)](docs/ML%20REPORT%20.pdf) · [Watch HTML/ML presentation video](docs/ML%20PRESENTATION%20ZOOM%20FINAL.mp4) · [Open notebook](notebooks/Employee_Attrition_10000_Google_Colab.ipynb)
 
 Project students (from the original submitted article): **Abdul Rehman** and **Muhammad Rizwan**.
 
@@ -16,8 +16,8 @@ This project compares **Logistic Regression, Random Forest, and SVM** for binary
 
 ## Report and presentation
 
-- **Research report (Turnitin-checked version):** [docs/ML_PROJECT_REPORT_FULL_FINAL.pdf](docs/ML_PROJECT_REPORT_FULL_FINAL.pdf)
-- **Recorded presentation video (MP4, video + audio):** [docs/ML PRESENTATION ZOOM.mp4](docs/ML%20PRESENTATION%20ZOOM.mp4)
+- **Research report (Turnitin-checked version):** [docs/ML REPORT .pdf](docs/ML%20REPORT%20.pdf)
+- **Recorded presentation video (MP4, video + audio):** [docs/ML PRESENTATION ZOOM FINAL.mp4](docs/ML%20PRESENTATION%20ZOOM%20FINAL.mp4)
 
 ## Experiment at a glance
 
@@ -46,7 +46,7 @@ Confusion matrix: TN = 1,665; FP = 3; FN = 32; TP = 300. All metrics refer to th
 
 ## Visual results
 
-These figures are included in the repository and display directly on GitHub. The [Turnitin research report (PDF)](docs/ML_PROJECT_REPORT_FULL_FINAL.pdf) contains the full write-up.
+These figures are included in the repository and display directly on GitHub. The [Turnitin research report (PDF)](docs/ML%20REPORT%20.pdf) contains the full write-up.
 
 ### Dataset and split
 
@@ -96,8 +96,8 @@ The training script writes validation and final metrics, a confusion matrix, cla
 │   ├── final_confusion_matrix.csv
 │   └── visual figures (.png)
 ├── docs/
-│   ├── ML_PROJECT_REPORT_FULL_FINAL.pdf
-│   └── ML PRESENTATION ZOOM.mp4
+│   ├── ML REPORT .pdf
+│   └── ML PRESENTATION ZOOM FINAL.mp4
 ├── requirements.txt
 ├── CITATION.cff
 └── LICENSE
